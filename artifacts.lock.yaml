@@ -1,0 +1,7 @@
+---
+metadata:
+  version: "1.0"
+artifacts:
+  - download_url: "https://raw.githubusercontent.com/my-hacbs-release-tests/e2e-base/push-to-cspv2-base/cspv2-fetch-fixture.txt"
+    checksum: "sha256:9abfb0baf52adbd7765e0a059d0e6b2d8d2ebf367581159ad0c9263d7eeca81d"
+    filename: "maven-repository/cspv2-fetch-fixture.txt"

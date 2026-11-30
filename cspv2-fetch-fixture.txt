@@ -1,0 +1,1 @@
+CSPv2 fetch integration fixture v1
